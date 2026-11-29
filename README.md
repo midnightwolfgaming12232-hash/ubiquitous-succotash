@@ -1,6 +1,6 @@
 # Ozzie OS
 
-A static, frontend-only recreation of the Ozzie OS login and cyberdeck desktop preview.
+A browser-local recreation of Ozzie OS with operator accounts, desktop apps, a terminal, file previews, settings, and an arcade game.
 
 ## Run locally
 
@@ -18,6 +18,4 @@ The workflow in `.github/workflows/pages.yml` publishes the repository root to G
 
 Live site: https://midnightwolfgaming12232-hash.github.io/ubiquitous-succotash/
 
-The sign-in and registration forms do not authenticate, store, or send account details. The File Manager can open files you explicitly select, and previews supported images and text locally in your browser; files are not uploaded or saved by the site. Other desktop apps are illustrative previews.
-
-The desktop reports the browser's online/offline state and, when supported, the browser-reported connection type. Browsers do not let a GitHub Pages site scan for Wi-Fi networks, connect to them, or guarantee that an online connection can reach the internet. Full Wi-Fi controls and unrestricted filesystem access require a native app.
+Operator profiles are stored locally in your browser; passwords are salted and hashed before storage. The File Manager opens only files you explicitly select. Browser-supported network, display, memory, battery, and storage information is shown by System Status. GitHub Pages cannot scan or control Wi-Fi hardware or expose unrestricted filesystem access.
