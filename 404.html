@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Ozzie OS</title>
+    <script>
+      const path = location.pathname.replace(/\/+$/, "") || "/";
+      location.replace("./?route=" + encodeURIComponent(path) + location.hash);
+    </script>
+  </head>
+  <body>
+    <p>Opening Ozzie OS…</p>
+  </body>
+</html>
